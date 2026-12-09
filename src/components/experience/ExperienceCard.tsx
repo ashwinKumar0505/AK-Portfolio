@@ -75,7 +75,7 @@ export function ExperienceCard({
           </div>
         </div>
 
-        <p className="mt-4 max-w-[68ch] text-base leading-relaxed text-ink-secondary">
+        <p className="mt-4 text-base leading-relaxed text-ink-secondary">
           {experience.summary}
         </p>
 

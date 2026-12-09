@@ -13,7 +13,7 @@ export interface PageSeoMetadata {
 
 const HOME_TITLE = "Ashwin Kumar | Senior Frontend Engineer & Product Builder";
 const HOME_DESCRIPTION =
-  "Senior Frontend Engineer with 7+ years of experience in React, TypeScript, frontend architecture, fintech, and AI-powered product development. Builder of Snapcode, Tradedia, and Jobdia.";
+  "Senior Frontend Engineer with 7+ years of experience, including 2+ years of technical leadership in React, TypeScript, frontend architecture, fintech, and AI-powered product development. Builder of Snapcode, Tradedia, and Jobdia.";
 
 function buildPersonJsonLd(): Record<string, unknown> {
   return {
@@ -33,6 +33,9 @@ function buildPersonJsonLd(): Record<string, unknown> {
     },
     sameAs: [PROFILE.socials.linkedin, PROFILE.socials.github, PROFILE.socials.medium],
     knowsAbout: [
+      "Technical Leadership",
+      "Frontend System Design",
+      "Mentoring & Coaching",
       "React",
       "TypeScript",
       "Frontend Architecture",

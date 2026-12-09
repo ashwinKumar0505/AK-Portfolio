@@ -7,7 +7,7 @@ export function ExperienceSection() {
     <SectionContainer
       id="experience"
       title="Professional Experience"
-      subtitle="Over seven years engineering high-reliability frontend systems across fintech, payments, e-commerce, and enterprise software."
+      subtitle="7+ years engineering high-reliability web systems—including 2+ years of hands-on technical leadership across fintech, payments, e-commerce, and enterprise software."
       className="border-t border-line bg-surface/25"
     >
       <div className="relative">

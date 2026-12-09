@@ -3,10 +3,10 @@ import { ABOUT_PARAGRAPHS, RECOGNITION } from "../../data/profile";
 import { SectionContainer } from "../common/SectionContainer";
 
 const FOCUS_AREAS = [
-  "Frontend Architecture & Micro-Frontends",
-  "AI-Powered Web Applications & Developer Tools",
-  "Web Performance & WCAG Accessibility",
-  "Zero-to-One Independent Product Building",
+  "Technical Leadership, Mentoring & Engineering Standards",
+  "Frontend System Design & Micro-Frontends",
+  "Web Performance, Security & WCAG Accessibility",
+  "AI-Powered Web Applications & 0 → 1 Product Building",
 ] as const;
 
 export function AboutSection() {
@@ -14,7 +14,7 @@ export function AboutSection() {
     <SectionContainer
       id="about"
       title="About Me"
-      subtitle="Engineering craft at enterprise scale paired with independent product ownership."
+      subtitle="Hands-on technical leadership at enterprise scale paired with independent product ownership."
       className="border-t border-line"
     >
       <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">

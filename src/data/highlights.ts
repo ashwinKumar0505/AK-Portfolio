@@ -3,48 +3,48 @@ export interface EngineeringHighlight {
   title: string;
   description: string;
   evidence: string;
-  icon: "blocks" | "refresh" | "git-fork" | "gauge" | "cpu" | "rocket";
+  icon: "users" | "blocks" | "git-fork" | "gauge" | "cpu" | "rocket";
 }
 
 export const ENGINEERING_HIGHLIGHTS: EngineeringHighlight[] = [
   {
+    id: "technical-leadership",
+    title: "Technical Leadership & Team Enablement",
+    description:
+      "2+ years leading and mentoring frontend teams of 4–5 engineers—driving architectural trade-offs, technical design and code reviews, engineering standards, sprint planning, and production root cause analysis.",
+    evidence: "Moniepoint (5 engineers) & Visa Inc. (4 engineers)",
+    icon: "users",
+  },
+  {
     id: "scalable-architecture",
     title: "Scalable Frontend Architecture",
     description:
-      "Designing typed, modular React and TypeScript applications with clear state boundaries, reusable component primitives, and long-term maintainability across multi-team codebases.",
+      "Designing typed, modular React and TypeScript systems with clear state boundaries, reusable design systems, Storybook documentation, and long-term maintainability across multi-team codebases.",
     evidence: "MonieDesk, Authorize.Net & EcoStruxure",
     icon: "blocks",
   },
   {
-    id: "legacy-modernization",
-    title: "Legacy Application Modernization",
+    id: "modernization-micro-frontends",
+    title: "Modernization & Micro-Frontends",
     description:
-      "Migrating legacy AngularJS and tightly coupled UI modules to modern React architectures incrementally using feature toggles, structured tests, and zero-downtime rollouts.",
-    evidence: "Visa Authorize.Net & MonieDesk rebuild",
-    icon: "refresh",
-  },
-  {
-    id: "micro-frontends",
-    title: "Micro-Frontend Architecture",
-    description:
-      "Structuring route-based micro-frontend applications with independent CI/CD pipelines and shared UI conventions so product teams ship safely without coupling release cycles.",
-    evidence: "Visa Inc., Moniepoint & Tata CLiQ",
+      "Driving incremental AngularJS-to-React migrations and Module Federation micro-frontend architectures with feature toggles, independent CI/CD pipelines, and zero-downtime rollouts.",
+    evidence: "Visa Authorize.Net, Moniepoint & Tata CLiQ",
     icon: "git-fork",
   },
   {
-    id: "performance-accessibility",
-    title: "Web Performance & Accessibility",
+    id: "performance-quality-accessibility",
+    title: "Performance, Quality & Accessibility",
     description:
-      "Improving Core Web Vitals, code splitting, API aggregation, and WCAG A/AA keyboard and contrast compliance for high-volume operational and merchant portals.",
-    evidence: "WCAG AA compliance & dashboard speedups",
+      "Enforcing TDD, Playwright E2E coverage, aggregated APIs, bundle optimization, and WCAG A/AA compliance—raising Lighthouse scores from 68 to 90+ while reducing regressions and rollbacks.",
+    evidence: "90+ Lighthouse, 30% fewer rollbacks & WCAG AA",
     icon: "gauge",
   },
   {
     id: "ai-product-development",
-    title: "AI-Powered Product Development",
+    title: "AI-Powered Products & Workflows",
     description:
-      "Integrating multimodal LLMs into practical developer and analytical workflows—from screenshot-to-code generation with sandboxed previews to AI-assisted stock screening.",
-    evidence: "Snapcode, Tradedia & Visa Hackathon",
+      "Integrating multimodal LLMs into production SaaS platforms and applying AI-assisted development workflows with strict security auditing and code review standards.",
+    evidence: "Snapcode, Tradedia, Moniepoint & Visa Hackathon",
     icon: "cpu",
   },
   {

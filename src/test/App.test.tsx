@@ -26,6 +26,7 @@ describe("Portfolio App", () => {
     ).toBeInTheDocument();
 
     expect(screen.getByText("Years of Software Engineering")).toBeInTheDocument();
+    expect(screen.getByText("Years of Technical Leadership")).toBeInTheDocument();
     expect(screen.getByText("Years in Fintech")).toBeInTheDocument();
     expect(screen.getByText("Live Independent Products")).toBeInTheDocument();
 
@@ -63,6 +64,8 @@ describe("Portfolio App", () => {
     expect(screen.getByText("Visa Inc.")).toBeInTheDocument();
     expect(screen.getByText("June 2023 – July 2025")).toBeInTheDocument();
     expect(screen.queryByText(/July 2025 – Current/i)).not.toBeInTheDocument();
+    expect(screen.getByText(/team of 5 frontend engineers/i)).toBeInTheDocument();
+    expect(screen.getByText(/team of 4 frontend engineers/i)).toBeInTheDocument();
   });
 
   it("expands and collapses experience contributions", async () => {

@@ -21,8 +21,9 @@ export function Footer() {
             </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink-muted">
               Senior Frontend Engineer &amp; Product Builder based in{" "}
-              {PROFILE.location}. Focused on scalable React architectures,
-              fintech systems, and independent digital products.
+              {PROFILE.location}. 7+ years in web engineering and 2+ years of
+              technical leadership across scalable React architectures, fintech
+              systems, and independent digital products.
             </p>
           </div>
 

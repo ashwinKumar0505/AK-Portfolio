@@ -147,7 +147,7 @@ export function HeroSection() {
                   {PROFILE.name}
                 </p>
                 <p className="mt-1 text-sm text-ink-muted">
-                  Frontend Architecture · Full-Stack Systems · AI Products
+                  Technical Leadership · Frontend Architecture · AI Products
                 </p>
 
                 <div className="mt-6 w-full border-t border-line pt-5 text-left">

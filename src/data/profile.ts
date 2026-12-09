@@ -17,9 +17,9 @@ export const PROFILE = {
   shortName: "AK",
   role: "Senior Frontend Engineer & Product Builder",
   headline:
-    "Building scalable web applications, modern frontend architectures, and AI-powered digital products.",
+    "Leading frontend teams, scalable web architectures, and AI-powered digital products.",
   intro:
-    "I am a Senior Software Engineer with 7+ years of experience specializing in React, TypeScript, frontend architecture, and scalable web applications, including 3+ years in fintech. Beyond enterprise engineering, I build and launch independent products that solve real-world problems.",
+    "Senior Software Engineer with 7+ years of experience, including 2+ years of technical leadership across fintech, payments, e-commerce, and enterprise platforms. I drive architectural decisions, mentor engineering teams, establish engineering standards, and ship scalable React and TypeScript applications—alongside 3 live independent full-stack SaaS products.",
   location: "Bengaluru, India",
   availability: "Open to new opportunities",
   email: "ashwin.gps@gmail.com",
@@ -42,6 +42,11 @@ export const PROFESSIONAL_HIGHLIGHTS: HighlightMetric[] = [
     detail: "Enterprise web platforms across fintech, payments, e-commerce, and energy",
   },
   {
+    value: "2+",
+    label: "Years of Technical Leadership",
+    detail: "Led teams of 4–5 frontend engineers, architecture decisions & standards at Moniepoint and Visa",
+  },
+  {
     value: "3+",
     label: "Years in Fintech",
     detail: "High-reliability payments & merchant operations at Visa and Moniepoint",
@@ -49,21 +54,16 @@ export const PROFESSIONAL_HIGHLIGHTS: HighlightMetric[] = [
   {
     value: "3",
     label: "Live Independent Products",
-    detail: "Snapcode, Tradedia, and Jobdia designed, engineered, and deployed live",
-  },
-  {
-    value: "0 → 1",
-    label: "End-to-End Product Development",
-    detail: "From architecture and AI workflows to APIs, databases, and cloud ops",
+    detail: "Snapcode, Tradedia, and Jobdia built 0 → 1 across UI, APIs, databases & cloud",
   },
 ];
 
 export const ABOUT_PARAGRAPHS: string[] = [
-  "I'm a Senior Software Engineer based in Bengaluru, India, with over seven years of experience building scalable web applications and digital products.",
-  "My expertise lies in React, TypeScript, frontend architecture, micro-frontends, performance optimization, and building maintainable engineering solutions.",
-  "I've worked across fintech, digital payments, e-commerce, and enterprise applications, contributing to complex application modernization initiatives and collaborating with cross-functional teams.",
-  "Beyond my professional work, I enjoy turning ideas into production-ready products. Through Snapcode, Tradedia, and Jobdia, I have expanded my experience across AI integration, backend development, databases, cloud infrastructure, authentication, SaaS product development, and digital product growth.",
-  "I am particularly interested in frontend architecture, AI-powered applications, developer tools, and solving meaningful engineering problems.",
+  "I'm a Senior Software Engineer based in Bengaluru, India, with 7+ years of experience—including 2+ years of hands-on technical leadership—designing and delivering scalable, high-performance, and accessible web applications.",
+  "Across Moniepoint and Visa, I have led and mentored teams of 4–5 frontend engineers while staying deeply hands-on—driving architectural decisions, running technical design and code reviews, establishing engineering standards, and collaborating with product and cross-functional engineering teams on planning and delivery.",
+  "My core expertise spans React, TypeScript, frontend system design, micro-frontends (Module Federation), test-driven development, web performance, security, and production reliability across fintech, digital payments, e-commerce, and enterprise platforms.",
+  "Beyond enterprise leadership, I turn ideas into production-ready products. Through Snapcode, Tradedia, and Jobdia, I own the full stack end-to-end—spanning UX, AI integration, Python and Node.js APIs, PostgreSQL and Firebase databases, authentication, technical SEO, and cloud infrastructure.",
+  "I am passionate about technical leadership, scalable frontend architecture, AI-assisted engineering workflows, and solving high-impact engineering problems.",
 ];
 
 export const RECOGNITION: RecognitionItem[] = [

@@ -1,4 +1,4 @@
-import { Blocks, Cpu, Gauge, GitFork, RefreshCw, Rocket } from "lucide-react";
+import { Blocks, Cpu, Gauge, GitFork, Rocket, Users } from "lucide-react";
 import {
   ENGINEERING_HIGHLIGHTS,
   type EngineeringHighlight,
@@ -6,8 +6,8 @@ import {
 import { SectionContainer } from "../common/SectionContainer";
 
 const HIGHLIGHT_ICONS: Record<EngineeringHighlight["icon"], typeof Blocks> = {
+  users: Users,
   blocks: Blocks,
-  refresh: RefreshCw,
   "git-fork": GitFork,
   gauge: Gauge,
   cpu: Cpu,
@@ -18,8 +18,8 @@ export function EngineeringHighlightsSection() {
   return (
     <SectionContainer
       id="engineering"
-      title="Engineering Beyond the UI"
-      subtitle="Architectural thinking, modernization discipline, and full-lifecycle product ownership developed across enterprise teams and independent launches."
+      title="Leadership & Engineering Beyond the UI"
+      subtitle="Hands-on technical leadership, architectural discipline, and full-lifecycle product ownership developed across enterprise teams and independent launches."
       className="border-t border-line"
     >
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
