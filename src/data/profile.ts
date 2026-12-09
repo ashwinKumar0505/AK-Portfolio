@@ -17,7 +17,7 @@ export const PROFILE = {
   shortName: "AK",
   role: "Senior Frontend Engineer & Product Builder",
   headline:
-    "Leading frontend teams, scalable web architectures, and AI-powered digital products.",
+    "Architecting scalable, high-performance web applications, driving frontend engineering excellence, and building AI-powered digital solutions.",
   intro:
     "Senior Software Engineer with 7+ years of experience, including 2+ years of technical leadership across fintech, payments, e-commerce, and enterprise platforms. I drive architectural decisions, mentor engineering teams, establish engineering standards, and ship scalable React and TypeScript applications—alongside 3 live independent full-stack SaaS products.",
   location: "Bengaluru, India",
